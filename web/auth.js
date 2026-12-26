@@ -14,8 +14,7 @@ function setIdentity(data) {
       try {await api("/auth/logout",{method:"POST"}); authUser=null;csrfToken=null;showLogin();}
       catch(e){error(e);}
     }));
-  $(".side-note").replaceChildren(authMode==="disabled"?"Development bypass":"Local workspace",
-    el("small",{},authMode==="disabled"?"Authentication disabled":"Authenticated access"));
+  if(authMode==="disabled") status.append(el("span",{class:"badge warning"},"Authentication disabled"));
 }
 function showLogin() {
   loginVisible=true; authUser=null; csrfToken=null; routeVersion++;
