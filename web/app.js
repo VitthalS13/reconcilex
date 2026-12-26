@@ -143,7 +143,7 @@ async function imports() {
       el("details",{},el("summary",{},"Original preview"),el("pre",{class:"detail"},pretty(data.sample))),
       el("div",{class:"actions"},save));
   }
-  return [heading("Data imports","CSV files are stored as separate, immutable batches."),
+  return [heading("Data imports"),
     panel(el("h2",{},"Import a source"),
       el("div",{class:"fields"},el("label",{},"Source type",kind),el("label",{},"CSV file",file)),
       el("div",{class:"actions"},button("Inspect columns",act(inspectFile),"primary")),preview),
@@ -218,8 +218,8 @@ async function runs() {
     try {const r=await post("/runs",{...payload,request_key:key});key=null;go("#run/"+r.id);}
     finally {queue.disabled=false;}
   }),"primary");
-  return [heading("Reconciliation","Choose exactly one batch per source. Runs never include unrelated batches."),
-    panel(el("h2",{},"New run"),el("div",{class:"fields"},kinds.map(k=>el("label",{},k,controls[k]))),
+  return [heading("Reconciliation"),
+    panel(el("h2",{},"New run"),el("p",{class:"muted"},"Select one batch per source."),el("div",{class:"fields"},kinds.map(k=>el("label",{},k,controls[k]))),
       el("label",{},"Policy",policy),synthBox,customBox,groupBox,autoSettings,
       el("p",{class:"muted"},"Strict mode leaves unknown fees and settlement rules unverified."),
       el("div",{class:"actions"},queue)),
@@ -323,7 +323,7 @@ async function audit() {
       button("Next",act(()=>load(offset+50)),"secondary",{disabled:rows.length<50})));
   }
   await load(0);
-  return [heading("Audit history","Recorded imports, run requests and review decisions."),panel(area)];
+  return [heading("Audit history"),panel(area)];
 }
 async function route() {
   const version=++routeVersion;
