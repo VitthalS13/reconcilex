@@ -27,8 +27,7 @@ async function caseQueue(runId="") {
   const toolbar=el("form",{class:"toolbar",onSubmit:act(async e=>{e.preventDefault();await load(0);})},
     state,search,el("button",{type:"submit",class:"secondary"},"Search"));
   await load(0);
-  return [heading("Exception workspace",runId ? "Investigations for run #"+runId+"." :
-    "Investigate discrepancies and track their resolution."),
+  return [heading("Exception workspace",runId ? "Investigations for run #"+runId+"." : ""),
     runId ? el("div",{class:"actions"},link("All exceptions","#exceptions","button")) : null,
     cards,panel(toolbar,area)];
 }

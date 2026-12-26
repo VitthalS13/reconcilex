@@ -19,7 +19,7 @@ class DashboardBundleTest(unittest.TestCase):
         parser = Scripts()
         parser.feed((ROOT / "web/index.html").read_text())
         self.assertEqual(len(parser.scripts), 1)
-        self.assertEqual(parser.scripts[0]["src"], "/studio.js?v=dashboard-copy-1")
+        self.assertEqual(parser.scripts[0]["src"], "/studio.js?v=dashboard-copy-2")
         self.assertIn("defer", parser.scripts[0])
         subprocess.run([sys.executable, "tools/build_ui.py", "--check"], cwd=ROOT,
                        check=True, capture_output=True)
