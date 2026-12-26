@@ -1,0 +1,3 @@
+processor_transaction_id,merchant_order_id,settlement_batch_id,gross_amount,currency,processor_event_time,processor_status,fee_amount,net_amount,processor_event_type
+P1,O1,PS1,102.00,USD,2026-01-01T10:00:00Z,SETTLED,2.00,100.00,CAPTURE
+P2,O2,PS2,26.00,USD,2026-01-01T10:00:00Z,SETTLED,1.00,25.00,CAPTURE

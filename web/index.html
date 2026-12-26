@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReconcileX Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/studio.js?v=2.7.2-release-review" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="mark">R</span><span>ReconcileX<small>FINANCIAL OPERATIONS</small></span></a>
+      <div class="workspace"><span class="workspace-icon">L</span><span>Local workspace<small>Development environment</small></span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav aria-label="Workspace">
+        <a href="#overview" data-view="overview"><span>◫</span> Overview</a>
+        <a href="#imports" data-view="imports"><span>▤</span> Data imports</a>
+        <a href="#runs" data-view="runs"><span>⇄</span> Reconciliation</a>
+        <a href="#exceptions" data-view="exceptions"><span>△</span> Exceptions</a>
+        <a href="#audit" data-view="audit"><span>≡</span> Audit history</a>
+      </nav>
+      <div class="side-note">Local workspace<br><small>Sign in required.</small></div>
+    </aside>
+    <main>
+      <header class="top"><div>Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div id="auth-status" class="auth-status"></div></header>
+      <div id="content" class="content" aria-live="polite"></div>
+    </main>
+  </div>
+  <dialog id="review"><form id="review-form">
+    <h2>Review result</h2><p id="review-description"></p>
+    <label>Reviewer<input name="actor" required maxlength="100" autocomplete="name"></label>
+    <label>Reason<textarea name="reason" required maxlength="2000" rows="4"></textarea></label>
+    <label id="group-confirm" class="check" hidden><input type="checkbox" name="confirm_group">I verified the group against independent evidence and understand individual pairings are not inferred.</label>
+    <p id="review-error" class="notice error" role="alert" hidden></p>
+    <div class="actions"><button type="button" id="cancel-review" class="secondary">Cancel</button>
+      <button type="submit" class="primary">Confirm decision</button></div>
+  </form></dialog>
+</body>
+</html>

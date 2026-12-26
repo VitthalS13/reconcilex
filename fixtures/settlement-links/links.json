@@ -1,0 +1,5 @@
+[
+  {"processor_id": "P1", "bank_id": "B1", "amount": "60.00"},
+  {"processor_id": "P1", "bank_id": "B2", "amount": "40.00"},
+  {"processor_id": "P2", "bank_id": "B2", "amount": "25.00"}
+]

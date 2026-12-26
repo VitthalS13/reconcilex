@@ -1,0 +1,6 @@
+processor_transaction_id,merchant_order_id,settlement_batch_id,gross_amount,currency,processor_event_time,processor_status,fee_amount,net_amount,processor_event_type,original_capture_id
+P1,O1,B1,60.00,USD,2026-01-01T11:00:00Z,SETTLED,1.50,58.50,CAPTURE,
+P2,O1,B1,40.00,USD,2026-01-01T12:00:00Z,SETTLED,1.10,38.90,CAPTURE,
+R1,O1,B1,-10.00,USD,2026-01-02T10:00:00Z,SETTLED,0.00,-10.00,REFUND,P1
+R2,O1,B1,-15.00,USD,2026-01-03T10:00:00Z,SETTLED,0.00,-15.00,REFUND,P2
+R3,O1,B1,-5.00,USD,2026-01-04T10:00:00Z,SETTLED,0.00,-5.00,REFUND,P1

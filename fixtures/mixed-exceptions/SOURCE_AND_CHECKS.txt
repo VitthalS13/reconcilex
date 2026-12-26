@@ -1,0 +1,7 @@
+ReconRiver synthetic reconciliation dataset
+Source: heybadrinath/reconriver-synthetic-reconciliation, generated/mixed-exceptions
+https://huggingface.co/datasets/heybadrinath/reconriver-synthetic-reconciliation/tree/main/generated/mixed-exceptions
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+The four CSV files are unchanged published synthetic data.
+The package manifest records their SHA-256 checksums and row counts.
+Run: python3 tools/verify_fixtures.py

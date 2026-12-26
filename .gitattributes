@@ -1,0 +1,2 @@
+# Preserve fixture bytes for checksum verification.
+fixtures/**/*.csv -text

@@ -1,0 +1,3 @@
+bank_entry_id,settlement_batch_id,credited_amount,currency,booked_at,bank_status
+B1,BS1,60.00,USD,2026-01-02T12:00:00Z,CREDITED
+B2,BS2,65.00,USD,2026-01-02T12:00:00Z,CREDITED

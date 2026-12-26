@@ -1,0 +1,3 @@
+internal_payment_id,merchant_order_id,gross_amount,currency,occurred_at,payment_status
+I1,O1,60.00,USD,2026-01-01T10:00:00Z,CAPTURED
+I2,O1,40.00,USD,2026-01-01T10:00:00Z,CAPTURED

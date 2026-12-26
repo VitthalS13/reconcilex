@@ -1,0 +1,42 @@
+{
+  "failure-recovery/bank_settlements.csv": {
+    "sha256": "6f358688a28534fb74cbd4a5a21b6ea21f94487a769e57d76f766eea8e159d20",
+    "rows": 1319
+  },
+  "failure-recovery/expected_reconciliation.csv": {
+    "sha256": "65aba82be19954f8b707b0f43930a8e9af613963557baef75f0c88e276bb339d",
+    "rows": 11369
+  },
+  "failure-recovery/internal_transactions.csv": {
+    "sha256": "8b409b250ec24ed02d0a8a1896c64be0d014f7c8605f520d813fe43c60e323f1",
+    "rows": 10100
+  },
+  "failure-recovery/processor_transactions.csv": {
+    "sha256": "565a014bc60060a44d360acda9bbe284e5e5fd9c1e35d9a69cc65cfab1d0b40c",
+    "rows": 10200
+  },
+  "mixed-exceptions/bank_settlements.csv": {
+    "sha256": "ab04479ee55193e39f965067af9348fddb01aa79b7d1255ecd59105f708a66ee",
+    "rows": 219
+  },
+  "mixed-exceptions/expected_reconciliation.csv": {
+    "sha256": "3fe217524798882c3ee2c329ecfb34d23d574b02835fd0dcf0dc481c94b28e3a",
+    "rows": 1244
+  },
+  "mixed-exceptions/internal_transactions.csv": {
+    "sha256": "41b10dada5952c24103dca2e7c73713d8b99f1616d7bb953a5455904d4169459",
+    "rows": 1010
+  },
+  "mixed-exceptions/processor_transactions.csv": {
+    "sha256": "b047ae72f6f36014012243074e77e37f5ae35635192fd0fc44c08e498ac754cf",
+    "rows": 1075
+  },
+  "settlement-links/bank.csv": {
+    "sha256": "aeb7a6f4d86a4e21b488f8ade2314cbc6d8979c23bbcc148e2873456f4e46680",
+    "rows": 2
+  },
+  "settlement-links/processor.csv": {
+    "sha256": "f401c594797518a2f100f2ce3d93d6ce4d1209f19b9d2c096e3e6921cd9b5eb7",
+    "rows": 2
+  }
+}

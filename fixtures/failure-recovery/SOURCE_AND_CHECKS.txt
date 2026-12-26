@@ -1,0 +1,13 @@
+ReconRiver synthetic reconciliation dataset — failure-recovery
+
+Source: heybadrinath/reconriver-synthetic-reconciliation, generated/failure-recovery
+https://huggingface.co/datasets/heybadrinath/reconriver-synthetic-reconciliation/tree/main/generated/failure-recovery
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+The four bundled CSV files are unchanged from the published scenario. Their Git
+blob IDs were checked against the upstream dataset tree on 2026-12-25. SHA-256
+checksums and row counts are in fixtures/manifest.json.
+
+The expected reconciliation file is used only for evaluation and is never
+imported as transaction evidence.
+Run: python3 tools/verify_fixtures.py
