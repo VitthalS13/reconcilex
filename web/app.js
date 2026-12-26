@@ -32,7 +32,7 @@ const button = (label, fn, cls="secondary", extra={}) => el("button",{type:"butt
 const link = (label, href, cls="") => el("a",{href,class:cls},label);
 const badge = status => el("span",{class:"badge " + status},status);
 const panel = (...c) => el("section",{class:"panel"},...c);
-const heading = (title, desc) => el("div",{class:"heading"},el("div",{},el("div",{class:"eyebrow"},"Financial reconciliation"),el("h1",{},title),el("p",{},desc)));
+const heading = (title, desc) => el("div",{class:"heading"},el("div",{},el("div",{class:"eyebrow"},"Financial reconciliation"),el("h1",{},title),desc ? el("p",{},desc) : null));
 const fmt = n => Number(n || 0).toLocaleString();
 const when = t => t ? new Date(t*1000).toLocaleString() : "—";
 const pretty = v => JSON.stringify(v,null,2);
@@ -96,13 +96,13 @@ async function overview() {
   let metrics=null, cases=null;
   if(latest?.status==="completed") [metrics,cases]=await Promise.all([
     api("/runs/"+latest.id+"/metrics"),api("/cases?run_id="+latest.id+"&limit=1")]);
-  return [heading("Overview","Live information from this local workspace."),
+  return [heading("Overview",""),
     el("div",{class:"metrics"},
       [["Imported batches",d.batches,""],["Source rows",d.source_rows,""],
        ["Pending review",metrics?.counts.pending || 0,"metric-warning"],
        ["Active exceptions",cases ? (cases.counts.open||0)+(cases.counts.investigating||0)+(cases.counts.awaiting_approval||0) : 0,"metric-warning"]]
       .map(([label,value,tone])=>el("div",{class:"metric"+(tone?" "+tone:"")},el("span",{},label),el("strong",{},fmt(value))))),
-    latest ? el("p",{class:"muted"},"Review and exception counts refer to latest run #"+latest.id+".") : null,
+    latest ? el("p",{class:"muted"},"Counts for run #"+latest.id) : null,
     panel(el("div",{class:"panel-head"},el("h2",{},"Recent runs"),link("Reconciliation →","#runs","button")),
       table(["Run","Status","Policy","Created"],d.recent_runs.map(r=>[
         link("#"+r.id,"#run/"+r.id),badge(r.status),r.policy,when(r.created)]))),
