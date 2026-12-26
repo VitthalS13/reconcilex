@@ -145,6 +145,6 @@ The [MIT License](LICENSE) applies to original ReconcileX Studio project code an
 
 ## Release checklist
 
-Run `python3 tools/release_audit.py` in a full Git checkout to screen tracked files and reachable history for selected credential patterns and sensitive filenames. This screening cannot certify that a repository is safe to publish. Review datasets, screenshots, binary files, history and licensing manually. See [public release review](docs/PUBLIC_RELEASE_REVIEW.md).
+Run `python3 tools/release_audit.py` in a full Git checkout to screen tracked files and reachable history for selected credential patterns and sensitive filenames. This screening cannot certify that a repository is safe to publish. Review datasets, screenshots, binary files, history and licensing manually. See [the private portfolio release readiness checklist](docs/RELEASE_READINESS.md).
 
 See [the release checklist](docs/GITHUB_RELEASE.md) for publishing steps and [the demo guide](docs/DEMO.md) for screenshots. Historical phase notes are in `docs/`.

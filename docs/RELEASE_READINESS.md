@@ -14,7 +14,7 @@ Review the README setup steps with a clean local installation. Check the sign-in
 
 - Review the repository and its entire Git history for secrets, private data and screenshots. A clean current tree alone does not cover history.
 - Confirm attribution and redistribution terms for all data and assets. The bundled ReconRiver scenarios are attributed in the README and source notes.
-- Choose a code license if you intend to grant reuse rights. No code license is included by default.
+- The MIT License in `LICENSE` covers original project code and documentation. Third-party data and assets remain subject to their own licenses and attribution requirements.
 - Review the demonstration screenshots. The included images predate sign-in and show synthetic data.
 - Keep the repository private until the owner explicitly approves publication.
 
